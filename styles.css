@@ -1,2 +1,57 @@
-
 /* Your CSS Code here. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.movieCard {
+    width: 80%;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: #232323;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.movieCard h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #f5c518;
+}
+
+.rating {
+    font-size: 16px;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.moviePic {
+    height: 400px;
+    width: 270px;
+    opacity: 0.95;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.movieDetail {
+    position: relative;
+    top: 15px;
+    width: 80%;
+    margin: 0 auto 20px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #dddddd;
+}
